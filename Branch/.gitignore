@@ -1,0 +1,7 @@
+@"
+.DS_Store
+Thumbs.db
+*.log
+"@ | Out-File -FilePath .gitignore -Encoding utf8
+git add .gitignore
+git commit -m "Add gitignore file"
